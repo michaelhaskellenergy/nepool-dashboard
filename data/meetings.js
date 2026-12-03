@@ -1493,8 +1493,87 @@ window.MEETINGS_DATA = {
           agenda_items: [
             {
               order: 1,
-              title: "Agenda pending — check back closer to the meeting date.",
+              time: "9:30 - 9:35",
+              agenda_number: "1.0",
+              title: "Chair's Opening Remarks",
+              type: "procedural",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 2,
+              time: "9:35 - 9:40",
+              agenda_number: "1.A",
+              title: "Approval of Minutes (66.67% Vote) - Minutes of the i) November 3, 2026 Markets Committee and ii) November 4-5, 2026 Markets Committee",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 3,
+              time: "9:40 - 9:50",
+              agenda_number: "2.0",
+              title: "MC Vice Chair Election (66.67%)",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 4,
+              time: "9:50 - 10:05",
+              agenda_number: "3.0",
+              title: "Manual M-11 Market Operations - Final discussion and vote of narrow changes to how the RAA Forecaster role is referenced and clarifications on Control Room re-dispatch notification (2nd Mtg) (66.67% Vote)",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 5,
+              time: "10:05 - 11:30",
+              agenda_number: "4.0",
+              title: "Improving Economic Dispatch for Low Load Conditions - Continued discussion on the ISO's proposal to reduce the Energy Offer Floor, including updates to its proposed floor price, to respond to increasing low load conditions and continued review of proposed redlines (3rd Mtg) (Future Vote)",
               type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 6,
+              time: "11:30 - 12:20",
+              agenda_number: "5.0",
+              title: "Summer 2026 Quarterly Markets Report - Internal Market Monitor presentation and discussion of the market data reporting from Summer 2026 (Notification)",
+              type: "informational",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 7,
+              time: "12:20 - 12:25",
+              agenda_number: "6.0",
+              title: "Other Business",
+              type: "procedural",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 8,
+              time: "12:25 - 12:30",
+              agenda_number: "7.0",
+              title: "Closing Remarks/Adjourn for the Day",
+              type: "procedural",
               materials: [],
               summary: "",
               maine_relevance: "",
