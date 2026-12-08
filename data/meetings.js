@@ -7735,8 +7735,54 @@ window.MEETINGS_DATA = {
           agenda_items: [
             {
               order: 1,
-              title: "Agenda pending — check back closer to the meeting date.",
+              time: "9:30 - 9:35",
+              agenda_number: "1.0",
+              title: "Opening Remarks",
+              type: "procedural",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 2,
+              time: "9:35 - 10:30",
+              agenda_number: "2.0",
+              title: "Draft 2027 Large Loads Forecast",
               type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 3,
+              time: "10:30 - 11:45",
+              agenda_number: "3.0",
+              title: "Draft 2027 Heating Electrification Forecast",
+              type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 4,
+              time: "11:45 - 12:25",
+              agenda_number: "4.0",
+              title: "Draft 2027 Transportation Electrification Forecast",
+              type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 5,
+              time: "12:25 - 12:30",
+              agenda_number: "5.0",
+              title: "Closing Remarks/Adjourn",
+              type: "procedural",
               materials: [],
               summary: "",
               maine_relevance: "",

@@ -1888,6 +1888,23 @@ window.SUMMARIES_DATA = {
       ],
       "2026-12-08": [
         {
+          "title": "2026-12-08 MC A00 - Actions Letter",
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/a00_mc_2026_12_08_actions_letter.pdf",
+          "ext": "pdf",
+          "summary": "The Markets Committee took three actions at its December 8, 2026 meeting: approving minutes from two November 2026 meetings, re-electing Benjamin Griffiths as Vice Chair for 2027, and recommending Participants Committee approval of revisions to Manual M-11 clarifying the RAA Forecaster Role and re-declaration procedures for Designated Entities. All three motions passed by voice vote with no opposition and one abstention in the End User Sector.",
+          "item_type": "Actions",
+          "maine_relevance": "low",
+          "maine_relevance_reason": "The actions are procedural in nature—minutes approval, a vice chair election, and a minor manual update—with no direct financial or operational impact specific to Maine ratepayers or utilities.",
+          "maine_mentions": [],
+          "topic_tags": [
+            "procedural",
+            "minutes",
+            "tariff",
+            "ancillary-services",
+            "market-operations"
+          ]
+        },
+        {
           "title": "2026-12-08 MC A00 - Agenda",
           "url": "https://www.iso-ne.com/static-assets/documents/100042/a00_mc_2026_12_08_agenda.docx",
           "ext": "docx",
@@ -2888,6 +2905,25 @@ window.SUMMARIES_DATA = {
             "ancillary-services",
             "settlement",
             "metering",
+            "regional-planning"
+          ]
+        },
+        {
+          "title": "2026-12-03 PC Notice of Actions",
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/npc-noa-2026-12-03.pdf",
+          "ext": "pdf",
+          "summary": "The NEPOOL Participants Committee held its December 3, 2026 Annual Meeting, approving minutes, the consent agenda, 2027 officer elections, the 2027 NEPOOL budget, billing policy revisions, and multiple components of the Capacity Auction Reforms – Seasonal Accreditation (CAR-SA) Proposal. The CAR-SA changes, covering market rules, reliability, transmission, and billing/financial assurance policy, passed with strong support (92.54%–100% depending on component). These actions reflect formal NEPOOL endorsement of significant capacity market structural reforms ahead of FERC filing.",
+          "item_type": "Actions",
+          "maine_relevance": "medium",
+          "maine_relevance_reason": "The CAR-SA capacity auction reforms and billing policy changes affect all ISO-NE market participants including Maine utilities and ratepayers, though Maine is not specifically mentioned in the document.",
+          "maine_mentions": [],
+          "topic_tags": [
+            "capacity-markets",
+            "tariff",
+            "settlement",
+            "ancillary-services",
+            "cost-allocation",
+            "compliance",
             "regional-planning"
           ]
         },
@@ -9344,6 +9380,123 @@ window.SUMMARIES_DATA = {
             "forecast"
           ]
         }
+      ],
+      "2026-12-11": [
+        {
+          "title": "2026-12-11 IPSAC A01 Agenda & Admin",
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/2026-12-11_a1.0_agenda_admin.pdf",
+          "ext": "pdf",
+          "summary": "This is the agenda and administrative items document for the December 11, 2026 IPSAC (Interregional Planning Stakeholder Advisory Committee) meeting, covering interregional coordination among ISO-NE, NYISO, and PJM. The meeting agenda includes discussion of regional planning needs, interconnection queue coordination, and FERC Order 1920 compliance changes to planning coordination protocols. The appendix describes the annual Order 1000 interregional coordination process and schedule.",
+          "item_type": "Procedural",
+          "maine_relevance": "low",
+          "maine_relevance_reason": "This is a procedural/administrative agenda document for a tri-regional interregional planning coordination meeting with no specific Maine, CMP, or Versant content.",
+          "maine_mentions": [],
+          "topic_tags": [
+            "transmission-planning",
+            "regional-planning",
+            "interconnection",
+            "compliance",
+            "interregional-coordination"
+          ]
+        },
+        {
+          "title": "2026-12-11 IPSAC A02.1 PJM Regional Transmission Expansion Planning Process",
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/2026-12-11_a2.1_pjm_planning_and_market_efficiency_updates.pdf",
+          "ext": "pdf",
+          "summary": "PJM presented an overview of its 2026 Regional Transmission Expansion Plan (RTEP) process to IPSAC, covering reliability proposal window results, supplemental (M-3) projects, and generation deactivation updates within the PJM footprint. The presentation described 72 proposals submitted in Window 1 addressing 2031 reliability violations, primarily in the ComEd and Mid-Atlantic zones, with board approvals expected in Q1 2027. Generation deactivations and withdrawn deactivation notices were also summarized.",
+          "item_type": "Presentation",
+          "maine_relevance": "low",
+          "maine_relevance_reason": "This presentation covers PJM transmission planning activities entirely within the PJM footprint, with no relevance to ISO-NE, Maine, CMP, or Versant.",
+          "maine_mentions": [],
+          "topic_tags": [
+            "transmission-planning",
+            "regional-planning",
+            "interconnection",
+            "clean-energy",
+            "capacity-markets"
+          ]
+        },
+        {
+          "title": "2026-12-11 IPSAC A02.2 ISO-NE Regional Planning Needs and Solutions",
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/2026-12-11_a2.2_iso-ne_regional_planning_needs_and_solutions.pdf",
+          "ext": "pdf",
+          "summary": "This December 2026 IPSAC presentation provides a status update on ISO-NE's regional transmission planning activities, including the selection of the 'Transmission Initiative Down East (TIDE)' project — a major transmission solution involving three new 345 kV lines in Maine and New Hampshire — along with updates on FERC Order 1920 compliance, the Asset Condition Reviewer function, and various area and economic studies. The TIDE project includes eight STATCOMs in Maine, NH, and northeastern MA, with a planned in-service date of Q4 2032. The RSP Project List was also updated, noting cancellation of the Maine 2028 Short Circuit Solutions project.",
+          "item_type": "Presentation",
+          "maine_relevance": "high",
+          "maine_relevance_reason": "The TIDE project — the region's selected longer-term transmission solution — is centered in Maine with three new 345 kV lines and multiple STATCOMs, directly affecting Maine's transmission infrastructure and CMP/Versant service territory, and the Maine 2028 Short Circuit Solutions project was canceled.",
+          "maine_mentions": [
+            "Three new 345 kV lines in ME and NH (one converted from 115 kV)",
+            "Eight 400 MVAR STATCOMs in ME, NH, and northeastern MA",
+            "Transmission Initiative Down East (TIDE) project selected",
+            "(ME) Maine 2028 Short Circuit Solutions — project was canceled",
+            "38 new projects, all components of the TIDE longer-term transmission project"
+          ],
+          "topic_tags": [
+            "transmission-planning",
+            "regional-planning",
+            "clean-energy",
+            "tariff",
+            "compliance",
+            "maine-specific",
+            "cost-allocation",
+            "interconnection"
+          ]
+        },
+        {
+          "title": "2026-12-11 IPSAC A02.3 NYISO Updates on Comprehensive System Planning Process",
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/2026-12-11_a2.3_nyiso_updates_on_comprehensive_system_planning_process.pdf",
+          "ext": "pdf",
+          "summary": "NYISO presented updates on its Comprehensive System Planning Process to the Interregional Planning Stakeholder Advisory Committee (IPSAC), covering the 2026 Reliability Needs Assessment (RNA) and upcoming 2027 Comprehensive Reliability Plan (CRP). The 2026 RNA identified three reliability needs beginning in 2032, including a statewide resource adequacy deficiency exceeding 1,850 MW by 2036 and transmission-constrained deficiencies in New York City and the Lower Hudson Valley. NYISO noted that in-state transmission alone cannot resolve the statewide need, implying potential interregional solutions may be relevant.",
+          "item_type": "Presentation",
+          "maine_relevance": "low",
+          "maine_relevance_reason": "This presentation focuses entirely on NYISO's internal New York State reliability planning process with no direct mention of Maine, CMP, Versant, or ISO-NE, though interregional planning discussions between NYISO and ISO-NE could have indirect implications for Maine over the long term.",
+          "maine_mentions": [],
+          "topic_tags": [
+            "transmission-planning",
+            "regional-planning",
+            "reliability-planning",
+            "capacity-markets",
+            "load-forecasting",
+            "interconnection",
+            "clean-energy"
+          ]
+        },
+        {
+          "title": "2026-12-11 IPSAC A03 Queue Interconnection Studies Update",
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/2026-12-11_a3.0_queue_interconnection_studies.pdf",
+          "ext": "pdf",
+          "summary": "This IPSAC presentation provides a routine update on interconnection queue projects across ISO-NE, NYISO, and PJM that may have interregional impacts on neighboring systems, as of November 1, 2026. It covers transmission and generation projects requiring cross-border coordination, including a small number of ISO-NE projects in Massachusetts and Vermont, and a larger number of NYISO and PJM projects primarily affecting PJM with a few directed toward ISO-NE. No Maine-specific projects or impacts are identified in the presented materials.",
+          "item_type": "Presentation",
+          "maine_relevance": "low",
+          "maine_relevance_reason": "No Maine-specific projects, interconnection points, utilities (CMP or Versant), or ratepayer impacts are referenced; the ISO-NE projects listed are all in Massachusetts and Vermont.",
+          "maine_mentions": [],
+          "topic_tags": [
+            "interconnection",
+            "transmission-planning",
+            "regional-planning",
+            "interregional-coordination",
+            "clean-energy",
+            "energy-markets"
+          ]
+        },
+        {
+          "title": "2026-12-11 IPSAC A04 FERC Order 1920 Planning Coordination Protocol Changes",
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/2026-12-11_a4.0_ferc_order_1920_planning_coordination_protocol_changes.pdf",
+          "ext": "pdf",
+          "summary": "ISO-NE presented proposed updates to the Northeastern ISO/RTO Planning Coordination Protocol to comply with FERC Order No. 1920, which requires formal interregional transmission planning coordination among ISO-NE, NYISO, and PJM. The changes cover data sharing, joint evaluation of interregional transmission projects, and stakeholder advisory processes, with a compliance filing deadline of June 14, 2027. All three ISO/RTOs have agreed on the proposed protocol updates, and stakeholder comments are due by December 31, 2026.",
+          "item_type": "Presentation",
+          "maine_relevance": "medium",
+          "maine_relevance_reason": "Interregional transmission planning and cost allocation frameworks directly affect how cross-border transmission projects serving Maine loads are evaluated and potentially cost-allocated to Maine ratepayers.",
+          "maine_mentions": [],
+          "topic_tags": [
+            "transmission-planning",
+            "regional-planning",
+            "cost-allocation",
+            "compliance",
+            "interconnection",
+            "tariff"
+          ]
+        }
       ]
     },
     "lfwg": {
@@ -9593,6 +9746,75 @@ window.SUMMARIES_DATA = {
             "capacity-markets",
             "forecast",
             "regional-planning"
+          ]
+        },
+        {
+          "title": "2026-12-11 LFC A02 Draft 2027 Large Loads Forecast",
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/a02_12112026_lfc_2027_large_loads_draft_forecast_presentation.pdf",
+          "ext": "pdf",
+          "summary": "ISO-NE presented its draft methodology for the 2027 large load forecast to the Load Forecast Committee, describing how prospective large loads (20 MW or greater) are identified via Transmission Owner surveys, derated based on project maturity and type, and integrated into hourly load profiles for the CELT 2027 forecast. The presentation notes that New England has seen only a few hundred MW of large loads in formal study phases, far less than other regions, and that the ISO's FERC filing on large loads could allow eligible customer applications starting June 1, 2027. No substantial methodology changes from CELT 2026 are anticipated.",
+          "item_type": "Presentation",
+          "maine_relevance": "medium",
+          "maine_relevance_reason": "Large load forecasting methodology directly affects the regional load forecast used in capacity planning and cost allocation, which impacts Maine's utilities (CMP and Versant) and ratepayers, though no Maine-specific large load projects are identified in this document.",
+          "maine_mentions": [],
+          "topic_tags": [
+            "load-forecasting",
+            "large-loads",
+            "capacity-markets",
+            "regional-planning",
+            "interconnection",
+            "forecast",
+            "clean-energy",
+            "transmission-planning"
+          ]
+        },
+        {
+          "title": "2026-12-11 LFC A03 Draft 2027 Heating Electrification Forecast",
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/a03_12112026_lfc_draft_2027_heating_electrification_forecast_presentation.pdf",
+          "ext": "pdf",
+          "summary": "ISO-NE presents a draft 2027 heating electrification forecast for the CELT 2027 report, incorporating revised heat pump adoption rates and updated demand modeling based on real-world metering data. Key changes include reduced heat pump adoption growth in both residential and commercial sectors, adjusted pathway allocations (more full displacement, less partial), and revised demand modeling that better reflects observed heat pump operation in cold weather. These changes collectively result in a significantly reduced CELT 2027 heating electrification forecast compared to CELT 2026.",
+          "item_type": "Presentation",
+          "maine_relevance": "high",
+          "maine_relevance_reason": "Maine is explicitly named multiple times as a state with increased emphasis on full displacement pathways, and Efficiency Maine Trust provided the primary real-world heat pump metering dataset used to revise the demand modeling methodology for the entire region.",
+          "maine_mentions": [
+            "Efficiency Maine Trust (EMT) provided ISO a metering dataset characterizing heat pump and other source heating loads across homes in Maine",
+            "Consisted of residential heat pumps (primarily ductless) sourced from EMT's Whole-Home Heat Pump (WHHP) rebate program",
+            "Increased emphasis on full displacement pathways in MA and ME to align with state programs",
+            "Full displacement is modeled as a distribution spanning 60-100% of the peak heating load, specified by the pathway and state policy guidance"
+          ],
+          "topic_tags": [
+            "load-forecasting",
+            "heating-electrification",
+            "demand-modeling",
+            "clean-energy",
+            "forecast",
+            "maine-specific",
+            "regional-planning",
+            "capacity-markets"
+          ]
+        },
+        {
+          "title": "2026-12-11 LFC A04 Draft 2027 Transportation Electrification Forecast",
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/a04_12112026_lfc_draft_2027_transportation_electrification_forecast_presentation.pdf",
+          "ext": "pdf",
+          "summary": "ISO-NE presented the draft 2027 Transportation Electrification Forecast for the CELT 2027 report, covering EV adoption across five vehicle classes (personal light-duty, fleet light-duty, medium-duty delivery, school buses, transit buses) at the county level for all New England states. Key updates include introduction of a PHEV component for personal light-duty vehicles, recalibration of early-stage adoption based on 2026 Q3 registration data, and updates to managed charging program participation rates. Maine-specific data shows 22,774 personal light-duty EVs and 1,009 fleet light-duty EVs as of 2026, with Maine projected to have notably higher PHEV market share (35% in 2030, declining to 14% by 2050) compared to other New England states.",
+          "item_type": "Presentation",
+          "maine_relevance": "medium",
+          "maine_relevance_reason": "Maine-specific EV registration benchmarks and PHEV adoption share projections are explicitly included, which will influence Maine's load forecasts and future capacity obligations for CMP and Versant customers.",
+          "maine_mentions": [
+            "ME row in EV Adoption Benchmarking table: 22,774 actual personal light-duty EVs vs. 26,425 CELT 2026 forecast; 1,009 actual fleet light-duty vs. 1,265 forecast",
+            "Maine PHEV adoption share forecast: 35% in 2030, 25% in 2040, 14% in 2050 — highest among New England states",
+            "County-level hourly demand forecasts cover Maine counties as part of the 67-county New England model"
+          ],
+          "topic_tags": [
+            "load-forecasting",
+            "transportation-electrification",
+            "ev-adoption",
+            "demand-response",
+            "clean-energy",
+            "forecast",
+            "regional-planning",
+            "maine-specific"
           ]
         }
       ]
