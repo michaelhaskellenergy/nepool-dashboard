@@ -5116,8 +5116,86 @@ window.MEETINGS_DATA = {
           agenda_items: [
             {
               order: 1,
-              title: "Agenda pending — check back closer to the meeting date.",
+              time: "9:30 - 9:35",
+              agenda_number: "1.0",
+              title: "Chair's Opening Remarks",
+              type: "procedural",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 2,
+              agenda_number: "1.1",
+              title: "Meeting Minutes (66.67% Vote): October 14, 2026 Joint MC/RC/TC Meeting Minutes; October 27, 2026 Joint TC/MC/RC Meeting Minutes; November 3, 2026 TC Meeting Minutes; November 19, 2026 TC Meeting Minutes",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 3,
+              time: "9:35 - 9:40",
+              agenda_number: "2.0",
+              title: "TC Vice-Chair Confirmation (66.67% Vote) - Vote to confirm Mr. David Burnham as Vice-Chair of the Transmission Committee for the upcoming two-year term commencing January 1, 2027",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 4,
+              time: "9:40 - 10:15",
+              agenda_number: "3.0",
+              title: "Order No. 2023 Related Changes - Transitional Withdrawal Penalty Disbursement (ISO-NE: Graham Jesmer) - Initial redline review of proposed Tariff changes to cover Transitional Withdrawal Penalty disbursement",
               type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 5,
+              time: "10:15 - 11:45",
+              agenda_number: "4.0",
+              title: "Transmission Right-Sizing (ISO-NE: Brent Oberlin) - Continued discussion on the transmission right-sizing framework and consideration of stakeholder feedback",
+              type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 6,
+              time: "12:30 - 1:40",
+              agenda_number: "5.0",
+              title: "FERC Order No. 1920 Compliance - Discussion on the interregional process requirements and review of the proposed Northeastern ISO/RTO Planning Protocol redlines (ISO-NE: Steven Judd); Discussion on revisions to local planning processes subject to Order No. 1920's requirements for local planning transparency (PTO-AC: Dave Burnham)",
+              type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 7,
+              time: "1:40 - 1:45",
+              agenda_number: "6.0",
+              title: "Other Business",
+              type: "procedural",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 8,
+              time: "1:45",
+              agenda_number: "7.0",
+              title: "Closing Remarks/Adjourn for the Day",
+              type: "procedural",
               materials: [],
               summary: "",
               maine_relevance: "",
@@ -7929,6 +8007,23 @@ window.MEETINGS_DATA = {
       tier: "secondary",
       description: "Addresses policy and interconnection issues related to distributed energy resources.",
       meetings: [
+        {
+          id: "dgwg-2027-02-08",
+          date: "2027-02-08",
+          iso_ne_url: "https://www.iso-ne.com/event-details?eventId=165599",
+          location: "Webex",
+          agenda_items: [
+            {
+              order: 1,
+              title: "Agenda pending — check back closer to the meeting date.",
+              type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            }
+          ]
+        },
         {
           id: "dgwg-2026-12-07",
           date: "2026-12-07",
