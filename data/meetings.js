@@ -1195,6 +1195,23 @@ window.MEETINGS_DATA = {
       description: "Develops and oversees wholesale electricity market rules for energy, capacity, and ancillary services.",
       meetings: [
         {
+          id: "mc-2027-02-09",
+          date: "2027-02-09",
+          iso_ne_url: "https://www.iso-ne.com/event-details?eventId=165140",
+          location: "TBD",
+          agenda_items: [
+            {
+              order: 1,
+              title: "Agenda pending — check back closer to the meeting date.",
+              type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            }
+          ]
+        },
+        {
           id: "mc-2026-11-18",
           date: "2026-11-18",
           iso_ne_url: "",
@@ -3040,8 +3057,111 @@ window.MEETINGS_DATA = {
           agenda_items: [
             {
               order: 1,
-              title: "Agenda pending — check back closer to the meeting date.",
+              time: "9:30 - 9:45",
+              agenda_number: "1.0",
+              title: "Chair's Opening Remarks",
+              type: "procedural",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 2,
+              agenda_number: "1.1",
+              title: "Meeting Minutes - October 14, 2026 MC/RC/TC Meeting; October 27, 2026 MC/RC/TC Meeting; November 17, 2026 RC Meeting",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 3,
+              agenda_number: "1.2",
+              title: "Confirmation of Vice-Chair Election - Vote to reconfirm Frank Ettori as Vice-Chair of the Reliability Committee for the upcoming term commencing January 1, 2027",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 4,
+              time: "9:45 - 9:50",
+              agenda_number: "2.0",
+              title: "Reliability Committee Consent Agenda - Review and concurrence of Generator and Transmission Applications that require Level 0 or I treatment",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 5,
+              agenda_number: "2.1",
+              title: "Discussion of Any Projects Pulled from the Consent Agenda",
+              type: "procedural",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 6,
+              time: "9:50 - 10:15",
+              agenda_number: "3.0",
+              title: "Level II/III Proposed Plan Applications (PPAs) - Present Proposed Plan Applications for Committee action on advisory recommendations for ISO-NE approval",
               type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 7,
+              agenda_number: "3.1",
+              title: "Kearsarge Storage LLC, 806 Sheridan Street Battery - Level III ***CEII Topic***",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 8,
+              agenda_number: "3.2",
+              title: "Kearsarge Storage LLC, 755 Walden Street Solar and Battery - Level III ***CEII Topic***",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 9,
+              agenda_number: "3.3",
+              title: "Eversource Energy Western Massachusetts North Affected System Operator (ASO) Distributed Energy Resource (DER) Group Study Project - Level III ***CEII Topic***",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 10,
+              agenda_number: "3.4",
+              title: "Eversource Energy Western Massachusetts South Affected System Operator (ASO) Distributed Energy Resource (DER) Group Study Project - Level III ***CEII Topic***",
+              type: "vote",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            },
+            {
+              order: 11,
+              title: "Eversource Energy Connecticut Affected System Operator (ASO) Distributed Energy Resource (DER) Group Study Project - Level III ***CEII Topic*** (Appendix I)",
+              type: "informational",
               materials: [],
               summary: "",
               maine_relevance: "",
