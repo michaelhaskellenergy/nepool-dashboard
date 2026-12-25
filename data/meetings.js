@@ -5284,6 +5284,23 @@ window.MEETINGS_DATA = {
       description: "Reviews transmission planning studies, cost allocations, and interconnection queue.",
       meetings: [
         {
+          id: "tc-2027-02-23",
+          date: "2027-02-23",
+          iso_ne_url: "https://www.iso-ne.com/event-details?eventId=165177",
+          location: "Renaissance Framingham Hotel and Conference Center, Framingham, MA",
+          agenda_items: [
+            {
+              order: 1,
+              title: "Agenda pending — check back closer to the meeting date.",
+              type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            }
+          ]
+        },
+        {
           id: "tc-2027-01-21",
           date: "2027-01-21",
           iso_ne_url: "https://www.iso-ne.com/event-details?eventId=165176",
