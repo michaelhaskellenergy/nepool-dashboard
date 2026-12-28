@@ -3071,6 +3071,23 @@ window.MEETINGS_DATA = {
       description: "Oversees bulk power system reliability standards, studies, and compliance for New England.",
       meetings: [
         {
+          id: "rc-2027-02-24",
+          date: "2027-02-24",
+          iso_ne_url: "https://www.iso-ne.com/event-details?eventId=165164",
+          location: "Renaissance Framingham Hotel and Conference Center, Framingham, MA",
+          agenda_items: [
+            {
+              order: 1,
+              title: "Agenda pending — check back closer to the meeting date.",
+              type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            }
+          ]
+        },
+        {
           id: "rc-2026-10-14",
           date: "2026-10-14",
           iso_ne_url: "",
@@ -6819,6 +6836,23 @@ window.MEETINGS_DATA = {
       tier: "core",
       description: "Reviews ISO-NE's long-range regional system planning and economic studies.",
       meetings: [
+        {
+          id: "pac-2027-02-25",
+          date: "2027-02-25",
+          iso_ne_url: "https://www.iso-ne.com/event-details?eventId=165351",
+          location: "WebEx",
+          agenda_items: [
+            {
+              order: 1,
+              title: "Agenda pending — check back closer to the meeting date.",
+              type: "presentation",
+              materials: [],
+              summary: "",
+              maine_relevance: "",
+              topic_tags: []
+            }
+          ]
+        },
         {
           id: "pac-2027-01-26",
           date: "2027-01-26",
